@@ -9,9 +9,9 @@ Across four projects we built a graphics pipeline from scratch: 2D rasterization
 <tr>
 <td width="50%" align="center">
 <a href="https://cal-cs184-student.github.io/hw1-prince-writeup/">
-<img src="https://raw.githubusercontent.com/cal-cs184-student/hw1-prince-writeup/main/assets/task7/hypercube.gif" height="200"><br>
+<img src="assets/hw1_hypercube.gif" height="200"><br>
 <b>HW1 · Rasterizer</b></a><br>
-<sub>Triangle rasterization · supersampling antialiasing · hierarchical transforms · barycentric interpolation · texture mapping with bilinear filtering and mipmaps</sub>
+<sub>Triangle rasterization · supersampling antialiasing · hierarchical transforms · barycentric interpolation · texture mapping with bilinear filtering and mipmaps · rotating 4D hypercube (extra)</sub>
 </td>
 <td width="50%" align="center">
 <a href="https://cal-cs184-student.github.io/hw2-prince-writeup/">
